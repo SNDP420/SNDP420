@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Sandeep 👋
 
-<!--
-**SNDP420/SNDP420** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ **BSc (Hons) Computing** student at **Informatics College Pokhara**, Nepal 🇳🇵
+I build web applications, turn data into dashboards, and I'm looking for an **internship** where I can contribute and keep learning.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I'm working on
+
+- **Final Year Project:** a barbershop **booking and product-sales web app** for LimeBarbershop
+- Building up my portfolio with Java web projects and data work
+
+## 🛠️ Skills
+
+| Area | Tools |
+|------|-------|
+| Web development | Java (Servlets/JSP), HTML, CSS, JavaScript |
+| Data & BI | Power BI, data science fundamentals |
+| Engineering practice | Software engineering, Git & GitHub |
+| Databases | SQL (MySQL) |
+
+
+## 📫 Get in touch
+
+- 📧 Email: sandeepgrg939@gmail.com
+- 📍 Pokhara, Nepal
+
+---
+
+⭐ Feel free to explore my repositories, and thanks for stopping by!
